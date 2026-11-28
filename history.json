@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-11-28T10:56:14",
+  "updated_at": "2026-11-28T18:42:59",
   "health": {
+    "79.137.196.223:2053": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1795891379.66832,
+      "latency_ms": 860.8
+    },
+    "vinyga35.quillmarsh.xyz:8443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 1051.7,
+      "last_seen": 1795891379.66832
+    },
     "apex.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -85,12 +97,6 @@
       "latency_ms": 289.6,
       "last_seen": 1795833968.0089402
     },
-    "79.137.196.223:2053": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1795833968.0089402,
-      "latency_ms": 215.0
-    },
     "newnvmb.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -119,12 +125,6 @@
       "strikes": 0,
       "alive": true,
       "latency_ms": 244.4,
-      "last_seen": 1795778932.6703718
-    },
-    "vinyga35.quillmarsh.xyz:8443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 296.5,
       "last_seen": 1795778932.6703718
     },
     "extra.telehelp.top:443": {
