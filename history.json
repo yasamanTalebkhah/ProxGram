@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-29T07:13:04",
+  "updated_at": "2026-11-29T16:19:11",
   "health": {
+    "hex.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 377.8,
+      "last_seen": 1795969151.1725297
+    },
+    "orbit.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 347.2,
+      "last_seen": 1795969151.1725297
+    },
+    "exp.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1795969151.1725297,
+      "latency_ms": 358.3
+    },
+    "teo.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 352.7,
+      "last_seen": 1795969151.1725297
+    },
+    "star.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 370.2,
+      "last_seen": 1795969151.1725297
+    },
+    "net88.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 359.2,
+      "last_seen": 1795969151.1725297
+    },
+    "ganemi87.tidelark.cc:8443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 816.2,
+      "last_seen": 1795969151.1725297
+    },
+    "5.102.37.20:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 670.1,
+      "last_seen": 1795969151.1725297
+    },
     "79.137.196.223:2053": {
       "strikes": 0,
       "alive": true,
@@ -61,12 +109,6 @@
       "latency_ms": 384.1,
       "last_seen": 1795863374.0988717
     },
-    "hex.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 382.8,
-      "last_seen": 1795863374.0988717
-    },
     "ext.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -97,24 +139,6 @@
       "latency_ms": 391.9,
       "last_seen": 1795863374.0988717
     },
-    "orbit.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 291.2,
-      "last_seen": 1795833968.0089402
-    },
-    "exp.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1795833968.0089402,
-      "latency_ms": 282.3
-    },
-    "teo.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 275.0,
-      "last_seen": 1795833968.0089402
-    },
     "newnvmb.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -132,12 +156,6 @@
       "alive": true,
       "last_seen": 1795810475.9987192,
       "latency_ms": 289.8
-    },
-    "star.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 244.4,
-      "last_seen": 1795778932.6703718
     },
     "extra.telehelp.top:443": {
       "strikes": 0,
@@ -162,12 +180,6 @@
       "alive": true,
       "latency_ms": 301.6,
       "last_seen": 1795747757.8959286
-    },
-    "net88.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 263.8,
-      "last_seen": 1795723543.82996
     },
     "gram.prxtg.top:443": {
       "strikes": 0,
@@ -365,12 +377,6 @@
       "strikes": 0,
       "alive": true,
       "latency_ms": 317.3,
-      "last_seen": 1794973026.088898
-    },
-    "ganemi87.tidelark.cc:8443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 316.4,
       "last_seen": 1794973026.088898
     },
     "podevi72.quietfjord.click:8443": {
