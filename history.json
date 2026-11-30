@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-30T03:46:47",
+  "updated_at": "2026-11-30T14:36:30",
   "health": {
+    "apex.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796049390.8107133,
+      "latency_ms": 276.2
+    },
+    "ghost.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 275.3,
+      "last_seen": 1796049390.8107133
+    },
+    "fast.prxtg.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 275.7,
+      "last_seen": 1796049390.8107133
+    },
+    "fly.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 274.7,
+      "last_seen": 1796049390.8107133
+    },
+    "rocket.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 279.2,
+      "last_seen": 1796049390.8107133
+    },
+    "pixel.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 279.8,
+      "last_seen": 1796049390.8107133
+    },
+    "mega.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 272.2,
+      "last_seen": 1796049390.8107133
+    },
+    "82.115.16.81:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 207.9,
+      "last_seen": 1796049390.8107133
+    },
     "hex.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -29,18 +77,6 @@
       "alive": true,
       "last_seen": 1795992315.4949808,
       "latency_ms": 202.4
-    },
-    "apex.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1795992315.4949808,
-      "latency_ms": 246.8
-    },
-    "ghost.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 248.8,
-      "last_seen": 1795992315.4949808
     },
     "nova.telehelp.top:443": {
       "strikes": 0,
@@ -114,12 +150,6 @@
       "latency_ms": 363.7,
       "last_seen": 1795936384.9523044
     },
-    "fast.prxtg.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 371.3,
-      "last_seen": 1795936384.9523044
-    },
     "flash.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -144,22 +174,10 @@
       "latency_ms": 394.6,
       "last_seen": 1795863374.0988717
     },
-    "fly.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 394.9,
-      "last_seen": 1795863374.0988717
-    },
     "amb.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
       "latency_ms": 382.4,
-      "last_seen": 1795863374.0988717
-    },
-    "rocket.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 391.9,
       "last_seen": 1795863374.0988717
     },
     "w.prxtg.top:443": {
@@ -310,18 +328,6 @@
       "strikes": 0,
       "alive": true,
       "latency_ms": 371.7,
-      "last_seen": 1795468210.041269
-    },
-    "pixel.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 372.3,
-      "last_seen": 1795468210.041269
-    },
-    "mega.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 375.5,
       "last_seen": 1795468210.041269
     },
     "kane32.mosswren.vip:8443": {
