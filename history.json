@@ -1,11 +1,108 @@
 {
-  "updated_at": "2026-12-01T05:03:03",
+  "updated_at": "2026-12-01T23:43:29",
   "health": {
     "ghost.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "newnvmb.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "tg24.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "amb.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "wgram.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "185.214.101.204:8443": {
       "strikes": 0,
       "alive": true,
-      "latency_ms": 272.1,
-      "last_seen": 1796101383.0817559
+      "latency_ms": 313.0,
+      "last_seen": 1796168609.1841354
+    },
+    "apex.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "rocket.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "pixel.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "high.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "srv-oowshw.smbiran.shop:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 374.0,
+      "last_seen": 1796168609.1841354
+    },
+    "ru1.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "flash.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "ext.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "red.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "mtpr.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "inner.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "au.telechatgram.in:8443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 355.8,
+      "last_seen": 1796168609.1841354
+    },
+    "191.44.90.128:8443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
+    },
+    "82.39.165.231:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796168609.1841354
     },
     "mega.telehelp.top:443": {
       "strikes": 0,
@@ -13,47 +110,11 @@
       "latency_ms": 269.5,
       "last_seen": 1796101383.0817559
     },
-    "newnvmb.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 265.7,
-      "last_seen": 1796101383.0817559
-    },
     "extra.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796101383.0817559,
       "latency_ms": 272.9
-    },
-    "tg24.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 272.1,
-      "last_seen": 1796101383.0817559
-    },
-    "amb.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 263.6,
-      "last_seen": 1796101383.0817559
-    },
-    "wgram.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796101383.0817559,
-      "latency_ms": 274.6
-    },
-    "185.214.101.204:8443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 184.6,
-      "last_seen": 1796101383.0817559
-    },
-    "apex.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796049390.8107133,
-      "latency_ms": 276.2
     },
     "fast.prxtg.top:443": {
       "strikes": 0,
@@ -65,18 +126,6 @@
       "strikes": 0,
       "alive": true,
       "latency_ms": 274.7,
-      "last_seen": 1796049390.8107133
-    },
-    "rocket.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 279.2,
-      "last_seen": 1796049390.8107133
-    },
-    "pixel.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 279.8,
       "last_seen": 1796049390.8107133
     },
     "82.115.16.81:443": {
@@ -126,12 +175,6 @@
       "latency_ms": 252.2,
       "last_seen": 1795992315.4949808
     },
-    "high.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1795992315.4949808,
-      "latency_ms": 247.8
-    },
     "orbit.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -156,24 +199,6 @@
       "latency_ms": 816.2,
       "last_seen": 1795969151.1725297
     },
-    "srv-oowshw.smbiran.shop:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 356.1,
-      "last_seen": 1795936384.9523044
-    },
-    "ru1.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 363.7,
-      "last_seen": 1795936384.9523044
-    },
-    "flash.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 370.0,
-      "last_seen": 1795936384.9523044
-    },
     "vinyga35.quillmarsh.xyz:8443": {
       "strikes": 0,
       "alive": true,
@@ -186,23 +211,11 @@
       "latency_ms": 384.1,
       "last_seen": 1795863374.0988717
     },
-    "ext.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 394.6,
-      "last_seen": 1795863374.0988717
-    },
     "w.prxtg.top:443": {
       "strikes": 0,
       "alive": true,
       "latency_ms": 301.2,
       "last_seen": 1795810475.9987192
-    },
-    "red.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 294.3,
-      "last_seen": 1795747757.8959286
     },
     "top.fastprx.top:443": {
       "strikes": 0,
@@ -240,12 +253,6 @@
       "latency_ms": 273.1,
       "last_seen": 1795690882.693808
     },
-    "mtpr.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 277.7,
-      "last_seen": 1795690882.693808
-    },
     "delene17.saltfern.xyz:8443": {
       "strikes": 0,
       "alive": true,
@@ -275,12 +282,6 @@
       "alive": true,
       "last_seen": 1795597539.077782,
       "latency_ms": 388.3
-    },
-    "inner.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 369.5,
-      "last_seen": 1795566841.287042
     },
     "porilo37.foxglade.xyz:8443": {
       "strikes": 0,
