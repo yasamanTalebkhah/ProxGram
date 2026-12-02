@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-01T23:43:29",
+  "updated_at": "2026-12-02T18:33:20",
   "health": {
+    "hex.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796236400.9802442,
+      "purged": true
+    },
+    "exp.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796236400.9802442,
+      "purged": true
+    },
+    "teo.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796236400.9802442,
+      "purged": true
+    },
+    "net88.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796236400.9802442,
+      "purged": true
+    },
+    "gram.prxtg.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796236400.9802442,
+      "purged": true
+    },
     "ghost.telehelp.top:443": {
       "strikes": 1,
       "alive": false,
@@ -134,24 +164,6 @@
       "latency_ms": 207.9,
       "last_seen": 1796049390.8107133
     },
-    "hex.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 446.7,
-      "last_seen": 1796010407.3936338
-    },
-    "exp.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796010407.3936338,
-      "latency_ms": 451.7
-    },
-    "teo.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 443.3,
-      "last_seen": 1796010407.3936338
-    },
     "5.102.37.20:443": {
       "strikes": 1,
       "alive": false,
@@ -187,12 +199,6 @@
       "latency_ms": 370.2,
       "last_seen": 1795969151.1725297
     },
-    "net88.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 359.2,
-      "last_seen": 1795969151.1725297
-    },
     "ganemi87.tidelark.cc:8443": {
       "strikes": 0,
       "alive": true,
@@ -222,12 +228,6 @@
       "alive": true,
       "latency_ms": 301.6,
       "last_seen": 1795747757.8959286
-    },
-    "gram.prxtg.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 257.1,
-      "last_seen": 1795723543.82996
     },
     "mikany52.quietfjord.click:8443": {
       "strikes": 0,
