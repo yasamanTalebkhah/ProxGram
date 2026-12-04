@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T10:10:09",
+  "updated_at": "2026-12-04T19:03:50",
   "health": {
+    "srv-pyibmm.nova-seacology-2.shop:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 311.4,
+      "last_seen": 1796411030.573884
+    },
+    "amb.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796411030.573884,
+      "purged": true
+    },
+    "win.sosproxy.space:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796411030.573884
+    },
     "srv-oowshw.smbiran.shop:443": {
       "strikes": 0,
       "alive": true,
@@ -63,12 +80,6 @@
     "star.telehelp.top:443": {
       "strikes": 1,
       "alive": false,
-      "last_seen": 1796379009.701954
-    },
-    "srv-pyibmm.nova-seacology-2.shop:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 409.1,
       "last_seen": 1796379009.701954
     },
     "newnvmb.telehelp.top:443": {
@@ -175,11 +186,6 @@
       "alive": false,
       "last_seen": 1796236400.9802442,
       "purged": true
-    },
-    "amb.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796168609.1841354
     },
     "185.214.101.204:8443": {
       "strikes": 0,
