@@ -1,23 +1,59 @@
 {
-  "updated_at": "2026-12-05T09:50:38",
+  "updated_at": "2026-12-05T18:30:21",
   "health": {
     "79.137.196.223:2053": {
       "strikes": 0,
       "alive": true,
-      "last_seen": 1796464238.5889497,
-      "latency_ms": 254.7
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 1282.4
+    },
+    "79.137.196.223:8443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 1921.6
+    },
+    "43.201.116.188:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 376.6,
+      "last_seen": 1796495421.9672403
+    },
+    "win.sosproxy.space:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 712.4
+    },
+    "fly.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 348.5
+    },
+    "inner.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 355.5
+    },
+    "extra.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796495421.9672403,
+      "latency_ms": 354.7
+    },
+    "unlimited.maxvpn.me:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 307.1,
+      "last_seen": 1796495421.9672403
     },
     "79.137.196.223:443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796464238.5889497,
       "latency_ms": 213.2
-    },
-    "79.137.196.223:8443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796464238.5889497,
-      "latency_ms": 253.1
     },
     "mega.telehelp.top:443": {
       "strikes": 2,
@@ -33,12 +69,6 @@
     "orbit.telehelp.top:443": {
       "strikes": 1,
       "alive": false,
-      "last_seen": 1796464238.5889497
-    },
-    "43.201.116.188:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 427.6,
       "last_seen": 1796464238.5889497
     },
     "srv-pyibmm.nova-seacology-2.shop:443": {
@@ -76,11 +106,6 @@
       "alive": false,
       "last_seen": 1796411030.573884,
       "purged": true
-    },
-    "win.sosproxy.space:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796411030.573884
     },
     "srv-oowshw.smbiran.shop:443": {
       "strikes": 0,
@@ -129,11 +154,6 @@
       "alive": false,
       "last_seen": 1796379009.701954,
       "purged": true
-    },
-    "fly.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796379009.701954
     },
     "newnvmb.telehelp.top:443": {
       "strikes": 2,
@@ -213,11 +233,6 @@
       "latency_ms": 313.0,
       "last_seen": 1796168609.1841354
     },
-    "inner.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796168609.1841354
-    },
     "191.44.90.128:8443": {
       "strikes": 1,
       "alive": false,
@@ -227,12 +242,6 @@
       "strikes": 1,
       "alive": false,
       "last_seen": 1796168609.1841354
-    },
-    "extra.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796101383.0817559,
-      "latency_ms": 272.9
     },
     "82.115.16.81:443": {
       "strikes": 0,
