@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-05T01:44:28",
+  "updated_at": "2026-12-05T09:50:38",
   "health": {
+    "79.137.196.223:2053": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796464238.5889497,
+      "latency_ms": 254.7
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796464238.5889497,
+      "latency_ms": 213.2
+    },
+    "79.137.196.223:8443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796464238.5889497,
+      "latency_ms": 253.1
+    },
+    "mega.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796464238.5889497,
+      "purged": true
+    },
+    "tg.prxtg.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796464238.5889497
+    },
+    "orbit.telehelp.top:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796464238.5889497
+    },
+    "43.201.116.188:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 427.6,
+      "last_seen": 1796464238.5889497
+    },
     "srv-pyibmm.nova-seacology-2.shop:443": {
       "strikes": 0,
       "alive": true,
@@ -25,29 +65,11 @@
       "last_seen": 1796435068.319797,
       "purged": true
     },
-    "79.137.196.223:2053": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796435068.319797,
-      "latency_ms": 229.3
-    },
     "io.telehelp.top:443": {
       "strikes": 2,
       "alive": false,
       "last_seen": 1796435068.319797,
       "purged": true
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796435068.319797,
-      "latency_ms": 212.3
-    },
-    "79.137.196.223:8443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796435068.319797,
-      "latency_ms": 206.0
     },
     "amb.telehelp.top:443": {
       "strikes": 2,
@@ -155,11 +177,6 @@
       "last_seen": 1796327831.8104146,
       "purged": true
     },
-    "mega.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796327831.8104146
-    },
     "hex.telehelp.top:443": {
       "strikes": 2,
       "alive": false,
@@ -227,18 +244,6 @@
       "strikes": 1,
       "alive": false,
       "last_seen": 1796010407.3936338
-    },
-    "tg.prxtg.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 252.2,
-      "last_seen": 1795992315.4949808
-    },
-    "orbit.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 347.2,
-      "last_seen": 1795969151.1725297
     },
     "ganemi87.tidelark.cc:8443": {
       "strikes": 0,
