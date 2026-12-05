@@ -1,11 +1,53 @@
 {
-  "updated_at": "2026-12-04T19:03:50",
+  "updated_at": "2026-12-05T01:44:28",
   "health": {
     "srv-pyibmm.nova-seacology-2.shop:443": {
       "strikes": 0,
       "alive": true,
-      "latency_ms": 311.4,
-      "last_seen": 1796411030.573884
+      "latency_ms": 285.0,
+      "last_seen": 1796435068.319797
+    },
+    "au.telechatgram.in:8443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 432.7,
+      "last_seen": 1796435068.319797
+    },
+    "star.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796435068.319797,
+      "purged": true
+    },
+    "fast.prxtg.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796435068.319797,
+      "purged": true
+    },
+    "79.137.196.223:2053": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796435068.319797,
+      "latency_ms": 229.3
+    },
+    "io.telehelp.top:443": {
+      "strikes": 2,
+      "alive": false,
+      "last_seen": 1796435068.319797,
+      "purged": true
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796435068.319797,
+      "latency_ms": 212.3
+    },
+    "79.137.196.223:8443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796435068.319797,
+      "latency_ms": 206.0
     },
     "amb.telehelp.top:443": {
       "strikes": 2,
@@ -22,12 +64,6 @@
       "strikes": 0,
       "alive": true,
       "latency_ms": 375.4,
-      "last_seen": 1796379009.701954
-    },
-    "au.telechatgram.in:8443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 377.0,
       "last_seen": 1796379009.701954
     },
     "nova.telehelp.top:443": {
@@ -73,11 +109,6 @@
       "purged": true
     },
     "fly.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796379009.701954
-    },
-    "star.telehelp.top:443": {
       "strikes": 1,
       "alive": false,
       "last_seen": 1796379009.701954
@@ -128,34 +159,6 @@
       "strikes": 1,
       "alive": false,
       "last_seen": 1796327831.8104146
-    },
-    "fast.prxtg.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796327831.8104146
-    },
-    "79.137.196.223:2053": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796327831.8104146,
-      "latency_ms": 920.9
-    },
-    "io.telehelp.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796327831.8104146
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796327831.8104146,
-      "latency_ms": 1190.4
-    },
-    "79.137.196.223:8443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796327831.8104146,
-      "latency_ms": 1962.2
     },
     "hex.telehelp.top:443": {
       "strikes": 2,
