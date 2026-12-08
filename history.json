@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T15:51:52",
+  "updated_at": "2026-12-08T16:00:02",
   "health": {
+    "orbit.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796745602.5461435,
+      "latency_ms": 475.0
+    },
+    "185.84.159.64:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 391.3,
+      "last_seen": 1796745602.5461435
+    },
     "free-vpn-maxvpn.maxvpn.me:2053": {
       "strikes": 0,
       "alive": true,
@@ -80,11 +92,6 @@
       "purged": true
     },
     "tg.prxtg.top:443": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796464238.5889497
-    },
-    "orbit.telehelp.top:443": {
       "strikes": 1,
       "alive": false,
       "last_seen": 1796464238.5889497
