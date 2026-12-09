@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-08T16:00:02",
+  "updated_at": "2026-12-09T01:46:56",
   "health": {
+    "79.137.196.223:2053": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796780816.583911,
+      "latency_ms": 202.3
+    },
+    "79.137.196.223:8443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796780816.583911,
+      "latency_ms": 213.0
+    },
+    "fly.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796780816.583911,
+      "latency_ms": 275.9
+    },
+    "extra.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796780816.583911,
+      "latency_ms": 269.3
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796780816.583911,
+      "latency_ms": 203.3
+    },
+    "152.237.230.106:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 534.6,
+      "last_seen": 1796780816.583911
+    },
+    "62.238.29.178:8443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796780816.583911
+    },
     "orbit.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
@@ -31,47 +72,17 @@
       "latency_ms": 726.9,
       "last_seen": 1796658712.1189876
     },
-    "79.137.196.223:2053": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 212.2
-    },
-    "79.137.196.223:8443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 223.6
-    },
     "win.sosproxy.space:443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796617216.9364305,
       "latency_ms": 601.1
     },
-    "fly.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 283.2
-    },
     "inner.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796617216.9364305,
       "latency_ms": 278.5
-    },
-    "extra.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 280.4
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 224.5
     },
     "unlimited.maxvpn.me:443": {
       "strikes": 0,
