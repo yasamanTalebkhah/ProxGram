@@ -1,17 +1,40 @@
 {
-  "updated_at": "2026-12-09T01:46:56",
+  "updated_at": "2026-12-09T13:44:45",
   "health": {
     "79.137.196.223:2053": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796780816.583911,
-      "latency_ms": 202.3
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796823885.067335
     },
     "79.137.196.223:8443": {
       "strikes": 0,
       "alive": true,
-      "last_seen": 1796780816.583911,
-      "latency_ms": 213.0
+      "last_seen": 1796823885.067335,
+      "latency_ms": 1896.3
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796823885.067335,
+      "latency_ms": 381.3
+    },
+    "152.237.230.106:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 677.9,
+      "last_seen": 1796823885.067335
+    },
+    "unlimited.maxvpn.me:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 435.6,
+      "last_seen": 1796823885.067335
+    },
+    "45.135.194.173:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 388.7,
+      "last_seen": 1796823885.067335
     },
     "fly.telehelp.top:443": {
       "strikes": 0,
@@ -24,18 +47,6 @@
       "alive": true,
       "last_seen": 1796780816.583911,
       "latency_ms": 269.3
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796780816.583911,
-      "latency_ms": 203.3
-    },
-    "152.237.230.106:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 534.6,
-      "last_seen": 1796780816.583911
     },
     "62.238.29.178:8443": {
       "strikes": 1,
@@ -83,12 +94,6 @@
       "alive": true,
       "last_seen": 1796617216.9364305,
       "latency_ms": 278.5
-    },
-    "unlimited.maxvpn.me:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 715.7,
-      "last_seen": 1796617216.9364305
     },
     "43.201.116.188:443": {
       "strikes": 0,
