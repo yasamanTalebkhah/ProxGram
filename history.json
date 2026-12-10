@@ -1,23 +1,64 @@
 {
-  "updated_at": "2026-12-10T04:41:25",
+  "updated_at": "2026-12-10T20:17:34",
   "health": {
     "79.137.196.223:2053": {
       "strikes": 0,
       "alive": true,
-      "last_seen": 1796877685.1173704,
-      "latency_ms": 221.9
+      "last_seen": 1796933854.719121,
+      "latency_ms": 300.4
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796933854.719121,
+      "latency_ms": 286.8
+    },
+    "free-vpn-maxvpn.maxvpn.me:2053": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 306.6,
+      "last_seen": 1796933854.719121
+    },
+    "206.1.103.239:443": {
+      "strikes": 1,
+      "alive": false,
+      "last_seen": 1796933854.719121
+    },
+    "orbit.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796933854.719121,
+      "latency_ms": 378.9
+    },
+    "inner.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796933854.719121,
+      "latency_ms": 396.6
+    },
+    "165.245.161.252:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 99.6,
+      "last_seen": 1796933854.719121
+    },
+    "201.79.136.110:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 106.7,
+      "last_seen": 1796933854.719121
+    },
+    "178.104.89.21:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 273.1,
+      "last_seen": 1796933854.719121
     },
     "79.137.196.223:8443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796877685.1173704,
       "latency_ms": 227.8
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796877685.1173704,
-      "latency_ms": 213.0
     },
     "unlimited.maxvpn.me:443": {
       "strikes": 0,
@@ -30,18 +71,6 @@
       "alive": true,
       "last_seen": 1796877685.1173704,
       "latency_ms": 271.2
-    },
-    "free-vpn-maxvpn.maxvpn.me:2053": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 319.1,
-      "last_seen": 1796877685.1173704
-    },
-    "206.1.103.239:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 276.9,
-      "last_seen": 1796877685.1173704
     },
     "152.237.230.106:443": {
       "strikes": 0,
@@ -66,12 +95,6 @@
       "alive": false,
       "last_seen": 1796780816.583911
     },
-    "orbit.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796745602.5461435,
-      "latency_ms": 475.0
-    },
     "185.84.159.64:443": {
       "strikes": 0,
       "alive": true,
@@ -95,12 +118,6 @@
       "alive": true,
       "last_seen": 1796617216.9364305,
       "latency_ms": 601.1
-    },
-    "inner.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796617216.9364305,
-      "latency_ms": 278.5
     },
     "43.201.116.188:443": {
       "strikes": 0,
