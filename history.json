@@ -1,33 +1,52 @@
 {
-  "updated_at": "2026-12-09T13:44:45",
+  "updated_at": "2026-12-10T04:41:25",
   "health": {
     "79.137.196.223:2053": {
-      "strikes": 1,
-      "alive": false,
-      "last_seen": 1796823885.067335
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796877685.1173704,
+      "latency_ms": 221.9
     },
     "79.137.196.223:8443": {
       "strikes": 0,
       "alive": true,
-      "last_seen": 1796823885.067335,
-      "latency_ms": 1896.3
+      "last_seen": 1796877685.1173704,
+      "latency_ms": 227.8
     },
     "79.137.196.223:443": {
       "strikes": 0,
       "alive": true,
-      "last_seen": 1796823885.067335,
-      "latency_ms": 381.3
+      "last_seen": 1796877685.1173704,
+      "latency_ms": 213.0
+    },
+    "unlimited.maxvpn.me:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 324.8,
+      "last_seen": 1796877685.1173704
+    },
+    "extra.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1796877685.1173704,
+      "latency_ms": 271.2
+    },
+    "free-vpn-maxvpn.maxvpn.me:2053": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 319.1,
+      "last_seen": 1796877685.1173704
+    },
+    "206.1.103.239:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 276.9,
+      "last_seen": 1796877685.1173704
     },
     "152.237.230.106:443": {
       "strikes": 0,
       "alive": true,
       "latency_ms": 677.9,
-      "last_seen": 1796823885.067335
-    },
-    "unlimited.maxvpn.me:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 435.6,
       "last_seen": 1796823885.067335
     },
     "45.135.194.173:443": {
@@ -41,12 +60,6 @@
       "alive": true,
       "last_seen": 1796780816.583911,
       "latency_ms": 275.9
-    },
-    "extra.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796780816.583911,
-      "latency_ms": 269.3
     },
     "62.238.29.178:8443": {
       "strikes": 1,
@@ -64,12 +77,6 @@
       "alive": true,
       "latency_ms": 391.3,
       "last_seen": 1796745602.5461435
-    },
-    "free-vpn-maxvpn.maxvpn.me:2053": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 341.7,
-      "last_seen": 1796658712.1189876
     },
     "13.140.208.52:8443": {
       "strikes": 0,
