@@ -1,41 +1,59 @@
 {
-  "updated_at": "2026-12-12T03:36:49",
+  "updated_at": "2026-12-12T18:55:06",
   "health": {
     "165.245.161.252:443": {
       "strikes": 0,
       "alive": true,
-      "latency_ms": 118.5,
-      "last_seen": 1797046609.356902
+      "latency_ms": 45.5,
+      "last_seen": 1797101706.7746763
     },
     "201.79.136.110:443": {
       "strikes": 0,
       "alive": true,
-      "latency_ms": 97.4,
-      "last_seen": 1797046609.356902
+      "latency_ms": 48.9,
+      "last_seen": 1797101706.7746763
     },
     "165.245.171.178:443": {
       "strikes": 0,
       "alive": true,
-      "latency_ms": 99.1,
-      "last_seen": 1797046609.356902
+      "latency_ms": 45.8,
+      "last_seen": 1797101706.7746763
+    },
+    "79.137.196.223:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1797101706.7746763,
+      "latency_ms": 759.1
+    },
+    "79.137.196.223:8443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1797101706.7746763,
+      "latency_ms": 760.4
+    },
+    "free-vpn-maxvpn.maxvpn.me:2053": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 281.6,
+      "last_seen": 1797101706.7746763
+    },
+    "orbit.telehelp.top:443": {
+      "strikes": 0,
+      "alive": true,
+      "last_seen": 1797101706.7746763,
+      "latency_ms": 978.6
+    },
+    "unlimited.maxvpn.me:443": {
+      "strikes": 0,
+      "alive": true,
+      "latency_ms": 607.9,
+      "last_seen": 1797101706.7746763
     },
     "79.137.196.223:2053": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1797046609.356902,
       "latency_ms": 265.0
-    },
-    "79.137.196.223:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1797046609.356902,
-      "latency_ms": 251.8
-    },
-    "79.137.196.223:8443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1797046609.356902,
-      "latency_ms": 283.9
     },
     "206.1.103.176:8880": {
       "strikes": 0,
@@ -65,34 +83,16 @@
       "latency_ms": 650.6,
       "last_seen": 1796984691.3885403
     },
-    "free-vpn-maxvpn.maxvpn.me:2053": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 306.6,
-      "last_seen": 1796933854.719121
-    },
     "206.1.103.239:443": {
       "strikes": 1,
       "alive": false,
       "last_seen": 1796933854.719121
-    },
-    "orbit.telehelp.top:443": {
-      "strikes": 0,
-      "alive": true,
-      "last_seen": 1796933854.719121,
-      "latency_ms": 378.9
     },
     "inner.telehelp.top:443": {
       "strikes": 0,
       "alive": true,
       "last_seen": 1796933854.719121,
       "latency_ms": 396.6
-    },
-    "unlimited.maxvpn.me:443": {
-      "strikes": 0,
-      "alive": true,
-      "latency_ms": 324.8,
-      "last_seen": 1796877685.1173704
     },
     "152.237.230.106:443": {
       "strikes": 0,
